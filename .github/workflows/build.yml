@@ -1,0 +1,21 @@
+name: Native iOS build
+on: [push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  ipa:
+    if: github.event.repository.visibility == 'public'
+    runs-on: macos-26
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: bash scripts/build.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: NativeLab
+          path: |
+            build/NativeLab.ipa
+            build/NativeLab.dSYM.zip
+          retention-days: 1
