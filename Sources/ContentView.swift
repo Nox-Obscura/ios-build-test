@@ -51,6 +51,7 @@ struct ContentView: View {
                     if busy { ProgressView() }
                     if !status.isEmpty { Text(status) }
                 }
+                Section("构建") { LabeledContent("构建编号", value: Bundle.main.object(forInfoDictionaryKey: "CFBundleVersion") as? String ?? "?") }
                 Section("文件") {
                     Button("读取 UTF-8 文本") { importing = true }
                     Button("导出本机记录") { exporting = true }
