@@ -13,7 +13,7 @@ index 07a5509..e567efa 100644
                  Image(uiImage: image).resizable()
              } else {
 diff --git a/src-tauri/preview-app/Sources/XWinCodePreview/Modifiers.swift b/src-tauri/preview-app/Sources/XWinCodePreview/Modifiers.swift
-index 440c50f..c2d10b0 100644
+index 440c50f..ef2f309 100644
 --- a/src-tauri/preview-app/Sources/XWinCodePreview/Modifiers.swift
 +++ b/src-tauri/preview-app/Sources/XWinCodePreview/Modifiers.swift
 @@ -4,6 +4,11 @@ import SwiftUI
@@ -28,6 +28,17 @@ index 440c50f..c2d10b0 100644
          for mod in node.mods {
              view = apply(mod, to: view, depth: depth, events: events)
          }
+@@ -92,6 +97,10 @@ enum Modifiers {
+             return buttonStyle(mod.string("value"), view)
+         case "controlSize":
+             return AnyView(view.controlSize(controlSize(mod.string("value"))))
++        case "navBarHidden":
++            return AnyView(view.toolbar(mod.fields["value"]?.bool == true ? .hidden : .visible, for: .navigationBar))
++        case "backHidden":
++            return AnyView(view.navigationBarBackButtonHidden(mod.fields["value"]?.bool ?? true))
+         case "navTitle":
+             return AnyView(
+                 view
 diff --git a/src-tauri/preview-app/Sources/XWinCodePreview/NodeView.swift b/src-tauri/preview-app/Sources/XWinCodePreview/NodeView.swift
 index 8688a7d..87e6a54 100644
 --- a/src-tauri/preview-app/Sources/XWinCodePreview/NodeView.swift
