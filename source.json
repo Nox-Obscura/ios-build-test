@@ -2,15 +2,24 @@
   "name": "XWinCode Preview",
   "identifier": "dev.xwincode.preview",
   "sourceURL": "https://raw.githubusercontent.com/Nox-Obscura/ios-build-test/xwincode-preview-feed/source.json",
-  "iconURL": "https://github.com/Nox-Obscura/ios-build-test/releases/download/xwincode-preview-v2.1.10/icon.png",
+  "iconURL": "https://github.com/Nox-Obscura/ios-build-test/releases/download/xwincode-preview-v2.1.11/icon.png",
   "apps": [
     {
       "name": "XWinCode Preview",
       "bundleIdentifier": "dev.xwincode.preview",
       "developerName": "OnelightCyber and contributors",
       "localizedDescription": "Companion app for live SwiftUI previews from XWinCode on Windows.",
-      "iconURL": "https://github.com/Nox-Obscura/ios-build-test/releases/download/xwincode-preview-v2.1.10/icon.png",
+      "iconURL": "https://github.com/Nox-Obscura/ios-build-test/releases/download/xwincode-preview-v2.1.11/icon.png",
       "versions": [
+        {
+          "version": "2.1.11",
+          "buildVersion": "11",
+          "date": "2026-12-07",
+          "downloadURL": "https://github.com/Nox-Obscura/ios-build-test/releases/download/xwincode-preview-v2.1.11/XWinCodePreview.ipa",
+          "size": 599852,
+          "sha256": "0cdb070d5572e2984f5b240ce83a4bf23b801279831341868cc9d9b4b4bae3bd",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.1.10",
           "buildVersion": "10",
