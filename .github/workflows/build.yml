@@ -1,4 +1,4 @@
-name: Native iOS build
+name: XWinCode Preview iOS build
 on: [push, workflow_dispatch]
 permissions:
   contents: read
@@ -6,16 +6,23 @@ jobs:
   ipa:
     if: github.event.repository.visibility == 'public'
     runs-on: macos-26
-    timeout-minutes: 10
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - run: bash scripts/build.sh
+      - uses: actions/checkout@v4
+        with:
+          repository: OnelightCyber/XWinCode
+          ref: 04eb4e6d3fc4c7591210c01f8ee146a849cb3500
+          path: xwincode-upstream
+          persist-credentials: false
+      - run: bash scripts/build-preview.sh
       - uses: actions/upload-artifact@v4
         with:
-          name: NativeLab
+          name: XWinCode-Preview
           path: |
-            build/NativeLab.ipa
-            build/NativeLab.dSYM.zip
+            build/XWinCodePreview.ipa
+            xwincode-upstream/LICENSE
+          if-no-files-found: error
           retention-days: 1
