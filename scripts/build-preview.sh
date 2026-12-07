@@ -2,6 +2,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 upstream="$PWD/xwincode-upstream/src-tauri/preview-app"
+git -C "$PWD/xwincode-upstream" apply "$PWD/scripts/preview-renderer.patch"
 out="$PWD/build"
 app="$out/Payload/XWinCodePreview.app"
 mkdir -p "$app"

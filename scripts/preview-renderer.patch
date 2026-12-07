@@ -1,0 +1,95 @@
+diff --git a/src-tauri/preview-app/Sources/XWinCodePreview/Modifiers.swift b/src-tauri/preview-app/Sources/XWinCodePreview/Modifiers.swift
+index 440c50f..c2d10b0 100644
+--- a/src-tauri/preview-app/Sources/XWinCodePreview/Modifiers.swift
++++ b/src-tauri/preview-app/Sources/XWinCodePreview/Modifiers.swift
+@@ -4,6 +4,11 @@ import SwiftUI
+ enum Modifiers {
+     static func apply(_ node: ViewNode, to base: AnyView, depth: Int, events: PreviewEvents) -> AnyView {
+         var view = base
++        switch node.string("borderShape") {
++        case "circle": view = AnyView(view.buttonBorderShape(.circle))
++        case "capsule": view = AnyView(view.buttonBorderShape(.capsule))
++        default: break
++        }
+         for mod in node.mods {
+             view = apply(mod, to: view, depth: depth, events: events)
+         }
+diff --git a/src-tauri/preview-app/Sources/XWinCodePreview/NodeView.swift b/src-tauri/preview-app/Sources/XWinCodePreview/NodeView.swift
+index 8688a7d..87e6a54 100644
+--- a/src-tauri/preview-app/Sources/XWinCodePreview/NodeView.swift
++++ b/src-tauri/preview-app/Sources/XWinCodePreview/NodeView.swift
+@@ -58,6 +58,8 @@ struct BaseView: View {
+             LabelNode(node: node, depth: depth)
+         case "Button":
+             ButtonNode(node: node, depth: depth)
++        case "XWCPresentation":
++            PresentationNode(node: node, depth: depth)
+         case "NavigationLink":
+             NavigationLinkNode(node: node, depth: depth)
+         case "Toggle":
+@@ -203,3 +205,65 @@ struct TabNode: View {
+         }
+     }
+ }
++
++// Present on the native screen so the system owns detents, dimming and dismissal.
++private struct PresentationNode: View {
++    let node: ViewNode
++    let depth: Int
++    @State private var isPresented = true
++    @Environment(\.previewEvents) private var events
++
++    private var anchor: some View {
++        Color.clear.frame(width: 0, height: 0).accessibilityHidden(true)
++    }
++
++    private var title: String { node.string("title") ?? "" }
++
++    var body: some View {
++        switch node.string("kind") {
++        case "sheet":
++            anchor.sheet(isPresented: $isPresented, onDismiss: dismiss) {
++                NodeList(nodes: node.children, depth: depth + 1)
++                    .presentationDetents(detents)
++                    .presentationDragIndicator(node.bool("dragIndicator") == true ? .visible : .automatic)
++            }
++        case "fullScreenCover":
++            anchor.fullScreenCover(isPresented: $isPresented, onDismiss: dismiss) {
++                NodeList(nodes: node.children, depth: depth + 1)
++            }
++        case "alert":
++            anchor.alert(title, isPresented: dismissal, actions: {
++                NodeList(nodes: node.children, depth: depth + 1)
++            })
++        case "confirmationDialog":
++            anchor.confirmationDialog(title, isPresented: dismissal, actions: {
++                NodeList(nodes: node.children, depth: depth + 1)
++            })
++        case "popover":
++            anchor.popover(isPresented: dismissal) {
++                NodeList(nodes: node.children, depth: depth + 1)
++            }
++        default:
++            anchor
++        }
++    }
++
++    private var detents: Set<PresentationDetent> {
++        switch node.string("detents") {
++        case "large": return [.large]
++        case "medium": return [.medium]
++        default: return [.medium, .large]
++        }
++    }
++
++    private var dismissal: Binding<Bool> {
++        Binding(get: { isPresented }, set: { shown in
++            isPresented = shown
++            if !shown { dismiss() }
++        })
++    }
++
++    private func dismiss() {
++        events.send(node.event ?? node.id, "tap", .null)
++    }
++}
