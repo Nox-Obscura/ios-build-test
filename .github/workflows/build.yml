@@ -1,16 +1,24 @@
 name: XWinCode Preview iOS build
-on: [push, workflow_dispatch]
+on:
+  push:
+    branches: [xwincode-preview-ios26]
+  workflow_dispatch:
+concurrency:
+  group: xwincode-preview-release
+  cancel-in-progress: false
 permissions:
   contents: read
 jobs:
   ipa:
-    if: github.event.repository.visibility == 'public'
+    if: github.event.repository.visibility == 'public' && github.ref_name == 'xwincode-preview-ios26'
+    permissions:
+      contents: write
     runs-on: macos-26
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
         with:
-          persist-credentials: false
+          persist-credentials: true
       - uses: actions/checkout@v4
         with:
           repository: OnelightCyber/XWinCode
@@ -26,3 +34,6 @@ jobs:
             xwincode-upstream/LICENSE
           if-no-files-found: error
           retention-days: 1
+      - run: bash scripts/publish-preview.sh
+        env:
+          GH_TOKEN: ${{ github.token }}
