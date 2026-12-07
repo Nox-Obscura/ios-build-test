@@ -1,3 +1,17 @@
+diff --git a/src-tauri/preview-app/Sources/XWinCodePreview/ContentNodes.swift b/src-tauri/preview-app/Sources/XWinCodePreview/ContentNodes.swift
+index 07a5509..e567efa 100644
+--- a/src-tauri/preview-app/Sources/XWinCodePreview/ContentNodes.swift
++++ b/src-tauri/preview-app/Sources/XWinCodePreview/ContentNodes.swift
+@@ -6,7 +6,8 @@ struct ImageNode: View {
+ 
+     var body: some View {
+         let resizable = node.has("resizable")
+-        if let image = node.image {
++        if let input = node.image {
++            let image = node.bool("template") == true ? input.withRenderingMode(.alwaysTemplate) : input
+             if resizable {
+                 Image(uiImage: image).resizable()
+             } else {
 diff --git a/src-tauri/preview-app/Sources/XWinCodePreview/Modifiers.swift b/src-tauri/preview-app/Sources/XWinCodePreview/Modifiers.swift
 index 440c50f..c2d10b0 100644
 --- a/src-tauri/preview-app/Sources/XWinCodePreview/Modifiers.swift
