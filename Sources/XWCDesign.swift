@@ -1,73 +1,74 @@
-// XWinCode Design 1 %7B%22pages%22%3A%5B%7B%22id%22%3A%227f290c55389a4287%22%2C%22name%22%3A%22%E5%8E%9F%E7%94%9F%E7%BB%84%E4%BB%B6%22%2C%22root%22%3A%7B%22id%22%3A%22781fa535aa184564%22%2C%22kind%22%3A%22VStack%22%2C%22props%22%3A%7B%22spacing%22%3A%2212%22%7D%2C%22children%22%3A%5B%7B%22id%22%3A%22e245e69bbf544458%22%2C%22kind%22%3A%22Button%22%2C%22props%22%3A%7B%22text%22%3A%22%E8%8F%9C%E5%8D%95%22%2C%22style%22%3A%22glass%22%2C%22symbol%22%3A%22line.3.horizontal%22%2C%22shape%22%3A%22circle%22%2C%22iconOnly%22%3A%22yes%22%2C%22width%22%3A%2244%22%2C%22height%22%3A%2244%22%7D%2C%22children%22%3A%5B%5D%7D%2C%7B%22id%22%3A%2230eff93dc9774a7c%22%2C%22kind%22%3A%22Button%22%2C%22props%22%3A%7B%22text%22%3A%22%E7%BB%A7%E7%BB%AD%22%2C%22style%22%3A%22glass%22%2C%22shape%22%3A%22capsule%22%7D%2C%22children%22%3A%5B%5D%7D%2C%7B%22id%22%3A%22661ce9cd09854b65%22%2C%22kind%22%3A%22Button%22%2C%22props%22%3A%7B%22text%22%3A%22%E8%BF%9E%E6%8E%A5%22%2C%22style%22%3A%22glassProminent%22%2C%22shape%22%3A%22capsule%22%7D%2C%22children%22%3A%5B%5D%7D%2C%7B%22id%22%3A%22872fc864b66a41ff%22%2C%22kind%22%3A%22Button%22%2C%22props%22%3A%7B%22text%22%3A%22%E6%8C%89%E9%92%AE%22%2C%22style%22%3A%22bordered%22%7D%2C%22children%22%3A%5B%5D%7D%2C%7B%22id%22%3A%226a88f7708ff644e4%22%2C%22kind%22%3A%22Button%22%2C%22props%22%3A%7B%22text%22%3A%22%E5%8F%96%E6%B6%88%22%2C%22style%22%3A%22plain%22%7D%2C%22children%22%3A%5B%5D%7D%2C%7B%22id%22%3A%2233ff2564808c4a9f%22%2C%22kind%22%3A%22Button%22%2C%22props%22%3A%7B%22text%22%3A%22%E6%B7%BB%E5%8A%A0%22%2C%22style%22%3A%22bordered%22%2C%22symbol%22%3A%22plus%22%2C%22shape%22%3A%22circle%22%2C%22iconOnly%22%3A%22yes%22%2C%22width%22%3A%2244%22%2C%22height%22%3A%2244%22%7D%2C%22children%22%3A%5B%5D%7D%2C%7B%22id%22%3A%22a04ab83aa15d442b%22%2C%22kind%22%3A%22NativeToolbar%22%2C%22props%22%3A%7B%22text%22%3A%22%E5%B7%A5%E5%85%B7%E6%A0%8F%22%2C%22symbol%22%3A%22line.3.horizontal%22%2C%22secondarySymbol%22%3A%22waveform%22%7D%2C%22children%22%3A%5B%5D%7D%2C%7B%22id%22%3A%22f99fdf6689934897%22%2C%22kind%22%3A%22NativeNavigation%22%2C%22props%22%3A%7B%22text%22%3A%22%E9%A1%B9%E7%9B%AE%22%7D%2C%22children%22%3A%5B%5D%7D%2C%7B%22id%22%3A%22604f5a2c98064073%22%2C%22kind%22%3A%22NativeSearch%22%2C%22props%22%3A%7B%22text%22%3A%22%E6%90%9C%E7%B4%A2%22%7D%2C%22children%22%3A%5B%5D%7D%2C%7B%22id%22%3A%22c0682718582146db%22%2C%22kind%22%3A%22TextField%22%2C%22props%22%3A%7B%22text%22%3A%22%E8%BE%93%E5%85%A5%E6%B6%88%E6%81%AF%22%2C%22preset%22%3A%22glassField%22%7D%2C%22children%22%3A%5B%5D%7D%2C%7B%22id%22%3A%2248354c71fa164d4e%22%2C%22kind%22%3A%22TextField%22%2C%22props%22%3A%7B%22text%22%3A%22%E8%BE%93%E5%85%A5%E6%96%87%E5%AD%97%22%2C%22preset%22%3A%22systemField%22%7D%2C%22children%22%3A%5B%5D%7D%2C%7B%22id%22%3A%2262cce91279224348%22%2C%22kind%22%3A%22Sheet%22%2C%22props%22%3A%7B%22text%22%3A%22%E6%89%93%E5%BC%80%20Sheet%22%2C%22prompt%22%3A%22%E9%80%89%E9%A1%B9%22%2C%22detent%22%3A%22medium%22%7D%2C%22children%22%3A%5B%7B%22id%22%3A%221c530c48b5f14c27%22%2C%22kind%22%3A%22Text%22%2C%22props%22%3A%7B%22text%22%3A%22%E7%B3%BB%E7%BB%9F%E5%BC%B9%E5%B1%82%E6%B5%8B%E8%AF%95%22%7D%2C%22children%22%3A%5B%5D%7D%5D%7D%2C%7B%22id%22%3A%22c4ec553538864349%22%2C%22kind%22%3A%22Menu%22%2C%22props%22%3A%7B%22text%22%3A%22%E9%80%89%E9%A1%B9%22%2C%22symbol%22%3A%22ellipsis%22%7D%2C%22children%22%3A%5B%5D%7D%2C%7B%22id%22%3A%226ebb74417e264452%22%2C%22kind%22%3A%22Button%22%2C%22props%22%3A%7B%22text%22%3A%22%E5%BA%95%E6%A0%8F%E6%B5%8B%E8%AF%95%22%2C%22style%22%3A%22bordered%22%2C%22destination%22%3A%22b8b03dc924ee485c%22%7D%2C%22children%22%3A%5B%5D%7D%5D%7D%2C%22showTitle%22%3Afalse%7D%2C%7B%22id%22%3A%22b8b03dc924ee485c%22%2C%22name%22%3A%22%E5%AF%BC%E8%88%AA%E6%B5%8B%E8%AF%95%22%2C%22root%22%3A%7B%22id%22%3A%22845e2a66fdd24deb%22%2C%22kind%22%3A%22VStack%22%2C%22props%22%3A%7B%22spacing%22%3A%2212%22%7D%2C%22children%22%3A%5B%7B%22id%22%3A%227744ff884189489b%22%2C%22kind%22%3A%22TabView%22%2C%22props%22%3A%7B%22preset%22%3A%22tabs%22%7D%2C%22children%22%3A%5B%5D%7D%5D%7D%2C%22showTitle%22%3Afalse%7D%5D%7D
+// XWinCode Design 1 %7B%22pages%22%3A%5B%7B%22id%22%3A%229afbccbc208548ed%22%2C%22name%22%3A%22%E5%8E%9F%E7%94%9F%E7%BB%84%E4%BB%B6%22%2C%22root%22%3A%7B%22id%22%3A%2268f7f3f63a2747b3%22%2C%22kind%22%3A%22VStack%22%2C%22props%22%3A%7B%22spacing%22%3A%2212%22%7D%2C%22children%22%3A%5B%7B%22id%22%3A%22a43dbd31047d439b%22%2C%22kind%22%3A%22Button%22%2C%22props%22%3A%7B%22text%22%3A%22%E8%8F%9C%E5%8D%95%22%2C%22style%22%3A%22glass%22%2C%22symbol%22%3A%22line.3.horizontal%22%2C%22shape%22%3A%22circle%22%2C%22iconOnly%22%3A%22yes%22%2C%22width%22%3A%2244%22%2C%22height%22%3A%2244%22%7D%2C%22children%22%3A%5B%5D%7D%2C%7B%22id%22%3A%2264445c50435240d8%22%2C%22kind%22%3A%22Button%22%2C%22props%22%3A%7B%22text%22%3A%22%E7%BB%A7%E7%BB%AD%22%2C%22style%22%3A%22glass%22%2C%22shape%22%3A%22capsule%22%7D%2C%22children%22%3A%5B%5D%7D%2C%7B%22id%22%3A%228e8638acfe004d06%22%2C%22kind%22%3A%22Button%22%2C%22props%22%3A%7B%22text%22%3A%22%E8%BF%9E%E6%8E%A5%22%2C%22style%22%3A%22glassProminent%22%2C%22shape%22%3A%22capsule%22%7D%2C%22children%22%3A%5B%5D%7D%2C%7B%22id%22%3A%227e5a3716c9da47de%22%2C%22kind%22%3A%22Button%22%2C%22props%22%3A%7B%22text%22%3A%22%E6%8C%89%E9%92%AE%22%2C%22style%22%3A%22bordered%22%7D%2C%22children%22%3A%5B%5D%7D%2C%7B%22id%22%3A%2232ddc6dfe40c4b8a%22%2C%22kind%22%3A%22Button%22%2C%22props%22%3A%7B%22text%22%3A%22%E5%8F%96%E6%B6%88%22%2C%22style%22%3A%22plain%22%7D%2C%22children%22%3A%5B%5D%7D%2C%7B%22id%22%3A%22f167cd501084427d%22%2C%22kind%22%3A%22Button%22%2C%22props%22%3A%7B%22text%22%3A%22%E6%B7%BB%E5%8A%A0%22%2C%22style%22%3A%22bordered%22%2C%22symbol%22%3A%22plus%22%2C%22shape%22%3A%22circle%22%2C%22iconOnly%22%3A%22yes%22%2C%22width%22%3A%2244%22%2C%22height%22%3A%2244%22%7D%2C%22children%22%3A%5B%5D%7D%2C%7B%22id%22%3A%22d27e0329241047f0%22%2C%22kind%22%3A%22NativeToolbar%22%2C%22props%22%3A%7B%22text%22%3A%22%E5%B7%A5%E5%85%B7%E6%A0%8F%22%2C%22symbol%22%3A%22line.3.horizontal%22%2C%22secondarySymbol%22%3A%22waveform%22%7D%2C%22children%22%3A%5B%5D%7D%2C%7B%22id%22%3A%22885d7c1900b2407a%22%2C%22kind%22%3A%22NativeNavigation%22%2C%22props%22%3A%7B%22text%22%3A%22%E9%A1%B9%E7%9B%AE%22%7D%2C%22children%22%3A%5B%5D%7D%2C%7B%22id%22%3A%22e1248026287d4144%22%2C%22kind%22%3A%22NativeSearch%22%2C%22props%22%3A%7B%22text%22%3A%22%E6%90%9C%E7%B4%A2%22%7D%2C%22children%22%3A%5B%5D%7D%2C%7B%22id%22%3A%224098910911e84aa7%22%2C%22kind%22%3A%22TextField%22%2C%22props%22%3A%7B%22text%22%3A%22%E8%BE%93%E5%85%A5%E6%B6%88%E6%81%AF%22%2C%22preset%22%3A%22glassField%22%7D%2C%22children%22%3A%5B%5D%7D%2C%7B%22id%22%3A%22b02fd4c9f13d4525%22%2C%22kind%22%3A%22TextField%22%2C%22props%22%3A%7B%22text%22%3A%22%E8%BE%93%E5%85%A5%E6%96%87%E5%AD%97%22%2C%22preset%22%3A%22systemField%22%7D%2C%22children%22%3A%5B%5D%7D%2C%7B%22id%22%3A%22e3e39f8824b64332%22%2C%22kind%22%3A%22Sheet%22%2C%22props%22%3A%7B%22text%22%3A%22%E6%89%93%E5%BC%80%20Sheet%22%2C%22prompt%22%3A%22%E9%80%89%E9%A1%B9%22%2C%22detent%22%3A%22medium%22%2C%22preset%22%3A%22systemSheet%22%7D%2C%22children%22%3A%5B%7B%22id%22%3A%22c8e0637eb25347c6%22%2C%22kind%22%3A%22Text%22%2C%22props%22%3A%7B%22text%22%3A%22%E7%B3%BB%E7%BB%9F%E5%BC%B9%E5%B1%82%E6%B5%8B%E8%AF%95%22%7D%2C%22children%22%3A%5B%5D%7D%5D%7D%2C%7B%22id%22%3A%22e90ada1a25d2459c%22%2C%22kind%22%3A%22Menu%22%2C%22props%22%3A%7B%22text%22%3A%22%E9%80%89%E9%A1%B9%22%2C%22symbol%22%3A%22ellipsis%22%7D%2C%22children%22%3A%5B%5D%7D%2C%7B%22id%22%3A%22fd2bbdee71dd460d%22%2C%22kind%22%3A%22Button%22%2C%22props%22%3A%7B%22text%22%3A%22%E5%BA%95%E6%A0%8F%E6%B5%8B%E8%AF%95%22%2C%22style%22%3A%22bordered%22%2C%22destination%22%3A%22b6832dd6659d4865%22%7D%2C%22children%22%3A%5B%5D%7D%5D%7D%2C%22showTitle%22%3Afalse%7D%2C%7B%22id%22%3A%22b6832dd6659d4865%22%2C%22name%22%3A%22%E5%AF%BC%E8%88%AA%E6%B5%8B%E8%AF%95%22%2C%22root%22%3A%7B%22id%22%3A%229cc89d62b04c4bf3%22%2C%22kind%22%3A%22VStack%22%2C%22props%22%3A%7B%22spacing%22%3A%2212%22%7D%2C%22children%22%3A%5B%7B%22id%22%3A%22a206139274e54195%22%2C%22kind%22%3A%22TabView%22%2C%22props%22%3A%7B%22preset%22%3A%22tabs%22%7D%2C%22children%22%3A%5B%5D%7D%5D%7D%2C%22showTitle%22%3Afalse%7D%5D%7D
 // Generated by XWinCode Design Mode.
 import SwiftUI
 
 struct XWCDesignedApp: View {
     var body: some View {
         NavigationStack {
-            XWCPage_7f290c55389a4287()
+            XWCPage_9afbccbc208548ed()
         }
     }
 }
 
-struct XWCPage_7f290c55389a4287: View {
-    @State private var preview_604f5a2c98064073 = ""
-    @State private var preview_c0682718582146db = ""
-    @State private var preview_48354c71fa164d4e = ""
-    @State private var preview_62cce91279224348 = false
+struct XWCPage_9afbccbc208548ed: View {
+    @State private var preview_e1248026287d4144 = ""
+    @State private var preview_4098910911e84aa7 = ""
+    @State private var preview_b02fd4c9f13d4525 = ""
+    @State private var preview_e3e39f8824b64332 = false
 
     var body: some View {
-        /* xwc:781fa535aa184564 */ VStack(alignment: .center, spacing: 12) {
+        /* xwc:68f7f3f63a2747b3 */ VStack(alignment: .center, spacing: 12) {
             if #available(iOS 26.0, *) {
-            /* xwc:e245e69bbf544458 */ Button(action: {}) { Image(systemName: "line.3.horizontal").accessibilityLabel(Text("菜单")) }.buttonStyle(.glass).buttonBorderShape(.circle).frame(width: 44, height: 44)
+            /* xwc:a43dbd31047d439b */ Button(action: {}) { Image(systemName: "line.3.horizontal").accessibilityLabel(Text("菜单")) }.buttonStyle(.glass).buttonBorderShape(.circle).frame(width: 44, height: 44)
             } else {
-            /* xwc:e245e69bbf544458 */ Button(action: {}) { Image(systemName: "line.3.horizontal").accessibilityLabel(Text("菜单")) }.buttonStyle(.bordered).frame(width: 44, height: 44)
+            /* xwc:a43dbd31047d439b */ Button(action: {}) { Image(systemName: "line.3.horizontal").accessibilityLabel(Text("菜单")) }.buttonStyle(.bordered).frame(width: 44, height: 44)
             }
             if #available(iOS 26.0, *) {
-            /* xwc:30eff93dc9774a7c */ Button("继续") { }.buttonStyle(.glass).buttonBorderShape(.capsule)
+            /* xwc:64445c50435240d8 */ Button("继续") { }.buttonStyle(.glass).buttonBorderShape(.capsule)
             } else {
-            /* xwc:30eff93dc9774a7c */ Button("继续") { }.buttonStyle(.bordered)
+            /* xwc:64445c50435240d8 */ Button("继续") { }.buttonStyle(.bordered)
             }
             if #available(iOS 26.0, *) {
-            /* xwc:661ce9cd09854b65 */ Button("连接") { }.buttonStyle(.glassProminent).buttonBorderShape(.capsule)
+            /* xwc:8e8638acfe004d06 */ Button("连接") { }.buttonStyle(.glassProminent).buttonBorderShape(.capsule)
             } else {
-            /* xwc:661ce9cd09854b65 */ Button("连接") { }.buttonStyle(.bordered)
+            /* xwc:8e8638acfe004d06 */ Button("连接") { }.buttonStyle(.bordered)
             }
-            /* xwc:872fc864b66a41ff */ Button("按钮") { }.buttonStyle(.bordered)
-            /* xwc:6a88f7708ff644e4 */ Button("取消") { }.buttonStyle(.plain)
-            /* xwc:33ff2564808c4a9f */ Button(action: {}) { Image(systemName: "plus").accessibilityLabel(Text("添加")) }.buttonStyle(.bordered).buttonBorderShape(.circle).frame(width: 44, height: 44)
+            /* xwc:7e5a3716c9da47de */ Button("按钮") { }.buttonStyle(.bordered)
+            /* xwc:32ddc6dfe40c4b8a */ Button("取消") { }.buttonStyle(.plain)
+            /* xwc:f167cd501084427d */ Button(action: {}) { Image(systemName: "plus").accessibilityLabel(Text("添加")) }.buttonStyle(.bordered).buttonBorderShape(.circle).frame(width: 44, height: 44)
             if #available(iOS 26.0, *) {
-            /* xwc:c0682718582146db */ TextField("输入消息", text: $preview_c0682718582146db).textFieldStyle(.plain).padding(12).glassEffect(.regular, in: .capsule)
+            /* xwc:4098910911e84aa7 */ TextField("输入消息", text: $preview_4098910911e84aa7).textFieldStyle(.plain).padding(12).glassEffect(.regular, in: .capsule)
             } else {
-            /* xwc:c0682718582146db */ TextField("输入消息", text: $preview_c0682718582146db).textFieldStyle(.roundedBorder)
+            /* xwc:4098910911e84aa7 */ TextField("输入消息", text: $preview_4098910911e84aa7).textFieldStyle(.roundedBorder)
             }
-            /* xwc:48354c71fa164d4e */ TextField("输入文字", text: $preview_48354c71fa164d4e).textFieldStyle(.roundedBorder)
-            /* xwc:62cce91279224348 */ Button("打开 Sheet") { preview_62cce91279224348 = true }.buttonStyle(.bordered).sheet(isPresented: $preview_62cce91279224348) {
+            /* xwc:b02fd4c9f13d4525 */ TextField("输入文字", text: $preview_b02fd4c9f13d4525).textFieldStyle(.roundedBorder)
+            /* xwc:e3e39f8824b64332 */ Button("打开 Sheet") { preview_e3e39f8824b64332 = true }.buttonStyle(.bordered).sheet(isPresented: $preview_e3e39f8824b64332) {
                 VStack {
-                    /* xwc:1c530c48b5f14c27 */ Text("系统弹层测试")
-                    Button("完成") { preview_62cce91279224348 = false }
+                    Text("选项").font(.headline)
+                    /* xwc:c8e0637eb25347c6 */ Text("系统弹层测试")
+                    Button("完成") { preview_e3e39f8824b64332 = false }
                 }.padding().presentationDetents([.medium]).presentationDragIndicator(.visible)
             }
-            /* xwc:c4ec553538864349 */ Menu { Button("操作") { } } label: { Label("选项", systemImage: "ellipsis") }
-            /* xwc:6ebb74417e264452 */ NavigationLink("底栏测试") { AnyView(XWCPage_b8b03dc924ee485c()) }.buttonStyle(.bordered)
+            /* xwc:e90ada1a25d2459c */ Menu { Button("操作") { } } label: { Label("选项", systemImage: "ellipsis") }
+            /* xwc:fd2bbdee71dd460d */ NavigationLink("底栏测试") { AnyView(XWCPage_b6832dd6659d4865()) }.buttonStyle(.bordered)
         }
             .navigationTitle("项目").navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .topBarLeading) {
-                    /* xwc:a04ab83aa15d442b */ Button(action: {}) { Image(systemName: "line.3.horizontal") }.accessibilityLabel(Text("菜单"))
+                    /* xwc:d27e0329241047f0 */ Button(action: {}) { Image(systemName: "line.3.horizontal") }.accessibilityLabel(Text("菜单"))
                 }
                 ToolbarItem(placement: .topBarTrailing) {
-                    /* xwc:a04ab83aa15d442b */ Button(action: {}) { Image(systemName: "waveform") }.accessibilityLabel(Text("操作"))
+                    /* xwc:d27e0329241047f0 */ Button(action: {}) { Image(systemName: "waveform") }.accessibilityLabel(Text("操作"))
                 }
             }
-            .searchable(text: $preview_604f5a2c98064073, prompt: Text("搜索"))
+            .searchable(text: $preview_e1248026287d4144, prompt: Text("搜索"))
     }
 }
 
-struct XWCPage_b8b03dc924ee485c: View {
+struct XWCPage_b6832dd6659d4865: View {
     var body: some View {
-        /* xwc:845e2a66fdd24deb */ VStack(alignment: .center, spacing: 12) {
-            /* xwc:7744ff884189489b */ TabView {
+        /* xwc:9cc89d62b04c4bf3 */ VStack(alignment: .center, spacing: 12) {
+            /* xwc:a206139274e54195 */ TabView {
                 VStack {
                     Text("首页")
                 }.tabItem { Label("首页", systemImage: "house") }
@@ -78,14 +79,14 @@ struct XWCPage_b8b03dc924ee485c: View {
     }
 }
 
-struct XWCPreview_7f290c55389a4287: View {
+struct XWCPreview_9afbccbc208548ed: View {
     var body: some View {
-        NavigationStack { XWCPage_7f290c55389a4287() }
+        NavigationStack { XWCPage_9afbccbc208548ed() }
     }
 }
 
-struct XWCPreview_b8b03dc924ee485c: View {
+struct XWCPreview_b6832dd6659d4865: View {
     var body: some View {
-        NavigationStack { XWCPage_b8b03dc924ee485c() }
+        NavigationStack { XWCPage_b6832dd6659d4865() }
     }
 }
